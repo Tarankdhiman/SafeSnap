@@ -1,0 +1,6 @@
+{
+  "name": "SafeSnap",
+  "description": "Preventative women's safety commute companion with time-locked GPS, Safe Snaps, Fake Call Shield, and silent duress protection.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
